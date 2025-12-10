@@ -35,6 +35,6 @@ El objetivo principal es ofrecer una **interfaz clara, moderna y responsiva**, q
 - **Registro y control de ventas**: historial de ventas visible en la interfaz.  
 - **Dashboard**: visualización de estadísticas y métricas clave.  
 - **Consumo de API REST**: todas las acciones sincronizan datos con el backend.  
-
+  https://farmaciamontecino.netlify.app/
 
 
